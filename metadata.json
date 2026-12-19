@@ -1,0 +1,6 @@
+{
+  "name": "JAMB Pass Pro",
+  "description": "Practice JAMB 2027 CBT exams on your phone with a real timer and instant results. Free to start.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
